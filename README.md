@@ -1,3 +1,34 @@
+# 🚀 Next.js Task & User Management Application
+
+Bu proje, **Next.js** ve **Redux Toolkit Query (RTK Query)** kullanılarak geliştirilmiş, rol bazlı yetkilendirme, gelişmiş form doğrulamaları ve dinamik görev/kullanıcı yönetimini barındıran modern bir web uygulamasıdır.
+
+---
+
+## 🛠️ Kullanılan Teknolojiler
+
+* **Framework:** Next.js (App Router), React
+* **State Management & Data Fetching:** Redux Toolkit, RTK Query
+* **Form & Validation:** Formik, Yup
+* **UI & Styling:** Material-UI (MUI), SCSS
+* **Type Safety:** TypeScript
+* **Mock Backend:** JSON Server
+
+---
+
+## ✨ Öne Çıkan Özellikler
+
+* **Görev Yönetimi (Todos):** Satır içi düzenleme (Inline Edit), klavye kısayolları (Enter/ESC) ve asenkron mutasyon yönetimi (`.unwrap()`).
+* **Kullanıcı Yönetimi (Users):** Rol bazlı görünürlük, kullanıcı ekleme modalları ve dinamik yetki anahtarları.
+* **Form Doğrulama (Validation):** Formik ve Yup entegrasyonu ile anlık hata mesajları ve güvenli onay (Dialog) mekanizmaları.
+* **Performans & Optimizasyon:** Arama alanlarında Debounce yapısı, RTK Query etiket yönetimi (`invalidatesTags`) ve build optimizasyonları.
+
+---
+
+## 🚀 Kurulum ve Çalıştırma
+
+1. **Bağımlılıkları Yükleyin:**
+   ```bash
+   npm install
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
